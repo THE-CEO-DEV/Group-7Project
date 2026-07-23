@@ -25,3 +25,6 @@ from student4_wordcount import count_words
 count_words("I have successfully graduated from Blossom Academy.")
 
 # TODO: Student 5 - import and call is_palindrome() here
+from student5_palindrome import is_palindrome
+is_palindrome("Miriam")
+
