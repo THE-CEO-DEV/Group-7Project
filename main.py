@@ -21,5 +21,7 @@ celsius_to_fahrenheit(30)
 celsius_to_fahrenheit(97)
 
 # TODO: Student 4 - import and call count_words() here
+from student4_wordcount import count_words
+count_words("I have successfully graduated from Blossom Academy.")
 
 # TODO: Student 5 - import and call is_palindrome() here
