@@ -8,6 +8,12 @@ print("=== Welcome to our Git Collaboration Project ===")
 get_greeting("Jack")
 
 # TODO: Student 2 - import and call add()/subtract() here
+from student2_calculator import add, subtract
+add(5, 3)
+subtract(10, 4)
+
+
+
 
 # TODO: Student 3 - import and call celsius_to_fahrenheit() here
 
