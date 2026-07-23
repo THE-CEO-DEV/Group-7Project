@@ -2,9 +2,10 @@
 # Each team member will add ONE line here to import and use their function.
 # This file is intentionally shared so we can practice git pull + merge conflicts.
 
+from student1_greeting import get_greeting
 print("=== Welcome to our Git Collaboration Project ===")
 
-# TODO: Student 1 - import and call get_greeting() here
+get_greeting("Jack")
 
 # TODO: Student 2 - import and call add()/subtract() here
 
