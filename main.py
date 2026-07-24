@@ -16,6 +16,9 @@ subtract(10, 4)
 
 
 # TODO: Student 3 - import and call celsius_to_fahrenheit() here
+from student3_temperature import celsius_to_fahrenheit
+celsius_to_fahrenheit(30)
+celsius_to_fahrenheit(97)
 
 # TODO: Student 4 - import and call count_words() here
 
